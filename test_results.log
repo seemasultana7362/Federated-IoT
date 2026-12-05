@@ -1,0 +1,15 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.7, pytest-9.1.1, pluggy-1.6.0 -- /Users/seemasultana/Documents/Federated-IoT/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/seemasultana/Documents/Federated-IoT
+configfile: pyproject.toml
+plugins: anyio-4.14.2
+collecting ... collected 5 items
+
+tests/test_secure_aggregation.py::test_secaggplus_imports PASSED         [ 20%]
+tests/test_secure_aggregation.py::test_secaggplus_configuration PASSED   [ 40%]
+tests/test_secure_aggregation.py::test_client_app_imports PASSED         [ 60%]
+tests/test_secure_aggregation.py::test_server_app_imports PASSED         [ 80%]
+tests/test_secure_aggregation.py::test_workflow_imports PASSED           [100%]
+
+============================== 5 passed in 2.21s ===============================

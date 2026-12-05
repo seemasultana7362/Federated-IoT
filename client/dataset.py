@@ -78,9 +78,15 @@ def load_client_dataset(
 
     data_dir = Path(data_dir)
 
-    client_path = (
-        data_dir / f"client_{client_id}.csv"
-    )
+    # Map zero-based Flower client IDs (0–4)
+# to existing dataset files (client_1.csv–client_5.csv).
+    if client_id < 0 or client_id >= 5:
+        raise ValueError(
+            f"Invalid client ID: {client_id}. Expected IDs 0–4."
+        )
+
+    dataset_id = client_id + 1
+    client_path = data_dir / f"client_{dataset_id}.csv"
 
     if not client_path.exists():
 
