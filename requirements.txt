@@ -20,5 +20,5 @@ tensorboard
 pyyaml
 
 tqdm
-
+gunicorn
 joblib
